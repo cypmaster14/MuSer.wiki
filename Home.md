@@ -6,9 +6,9 @@ Develop a multi-platform application able to offer multiple user experiences bas
 
 ## Team members:
 
-* Cehan Dan
-* Cristea Alexandru
+* Cehan Dan Stefan
+* Cristea Alexandru Gaby
 * Lazar Lila-Ciprian
-* Lupu Silviu [defunct] 😕 
+* Lupu Silviu [defunct]
 
 ## Other Info
