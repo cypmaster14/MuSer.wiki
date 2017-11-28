@@ -9,6 +9,6 @@ Develop a multi-platform application able to offer multiple user experiences bas
 * Cehan Dan
 * Cristea Alexandru
 * Lazar Lila-Ciprian
-* Lupu Silviu [defunct]
+* Lupu Silviu [defunct] 😕 
 
 ## Other Info
