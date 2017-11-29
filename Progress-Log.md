@@ -1,5 +1,7 @@
 ## Progress Log
 
+![alt text](http://www.executivehirenews.co.uk/latest-news/wp-content/uploads/2014/10/2014-Weld-Off-winners-action-shot.jpg)
+
 ### Week 5
 * Go over the list of projects
 * Analyze each one
