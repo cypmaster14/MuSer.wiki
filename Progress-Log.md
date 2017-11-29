@@ -33,3 +33,6 @@
 * Experiment with the technologies that will be used in the implementation of the project (AWS Lambda, AWS API Gateway, Dynamo DB)
 * Install GraphDB server on EC2 Instance
 * Finished [MuSeR Scholarly HTML](https://cypmaster14.github.io/MuSer/)
+
+#### D Component WIP
+![alt text](https://imgur.com/a/a4sGn)
