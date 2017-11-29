@@ -19,14 +19,14 @@
 * Experiment with SPARQL endpoints
 
 ### Week 8
-* Create the UI mockups
-* Create the general architecture diagram
-* Create the conceptual model - RDF graph - diagram
+* Create the [UI mockups](https://github.com/cypmaster14/MuSer/tree/master/misc/mocks)
+* Create the general [architecture diagram](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/general_architecture.png)
+* Create the [conceptual model - RDF graph - diagram](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/rdf_graph.png)
 * Started working on Scholarly HTML
 
 ### Week 9
 * Finished Open API Documentation  - [MuSeR @ SwaggerHub](https://app.swaggerhub.com/apis/WADE-Muser/muser/1.0.0)
-* Create Use-Case, Sequence diagrams
+* Create [Use-Case](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/use_case.png), Sequence [Get Artist](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/sequence_get_artist.png) / [Generate Playlist diagrams](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/sequence_generate_playlist.png)
 * Create AWS Account
 * Experiment with the technologies that will be used in the implementation of the project (AWS Lambda, AWS API Gateway, Dynamo DB)
 * Install GraphDB server on EC2 Instance
