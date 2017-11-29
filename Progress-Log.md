@@ -35,4 +35,4 @@
 * Finished [MuSeR Scholarly HTML](https://cypmaster14.github.io/MuSer/)
 
 #### D Component WIP
-![alt text](https://imgur.com/a/a4sGn)
+![alt text](https://i.imgur.com/fNv8hTq.jpg)
