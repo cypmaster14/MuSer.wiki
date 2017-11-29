@@ -1,7 +1,7 @@
 Welcome to the MuSer wiki!
 
 <meta charset='UTF-8'>
-<meta name='keywords' content='your, tags'>
+<meta name='keywords' content='wade, muser, semantic web'>
 
 ## Description
 
