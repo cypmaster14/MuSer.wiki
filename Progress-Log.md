@@ -20,12 +20,14 @@
 
 ### Week 8
 * Create the interface mockups
-* Create the diagram of the architecture
+* Create the general architecture diagram
+* Create the conceptual model - RDF graph - diagram
 * Started working on Scholarly HTML
 
 ### Week 9
-* Finished Open API Documentation
+* Finished Open API Documentation  - [MuSeR @ SwaggerHub](https://app.swaggerhub.com/apis/WADE-Muser/muser/1.0.0)
 * Create Use-Case, Sequence diagrams
 * Create AWS Account
-* Testing the technologies that will be used in the implementation of the project (AWS Lambda, AWS API Gateway, Dynamo DB)
+* Experiment with the technologies that will be used in the implementation of the project (AWS Lambda, AWS API Gateway, Dynamo DB)
 * Install GraphDB server on EC2 Instance
+* Finished [MuSeR Scholarly HTML](https://cypmaster14.github.io/MuSer/)
