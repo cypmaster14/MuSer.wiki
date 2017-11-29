@@ -1,7 +1,9 @@
 Welcome to the MuSer wiki!
 
 <meta charset='UTF-8'>
-<meta name='keywords' content='wade, muser, semantic web'>
+<meta name='keywords' content='muser, wade, project, infoiasi, web, semantic'>
+<meta name='description' content='Music Smart Enhancer - a cross-platform smart playlist manager'>
+
 
 ## Description
 
