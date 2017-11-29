@@ -34,5 +34,5 @@
 * Install GraphDB server on EC2 Instance
 * Finished [MuSeR Scholarly HTML](https://cypmaster14.github.io/MuSer/)
 
-#### D Component WIP
 ![alt text](https://i.imgur.com/fNv8hTq.jpg)
+#### [Moments] D Component struggle @ 4 AM ...
