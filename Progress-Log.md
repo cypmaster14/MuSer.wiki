@@ -6,9 +6,9 @@
 * Picked MuSer
 
 ### Week 6
-* First meetup
-* Analyze project requirements
-* Brainstorm over how to implement the project's requirements
+* First project meetings
+* Analyze [project requirements](https://profs.info.uaic.ro/~busaco/teach/courses/wade/projects/#music-ux-smart-enhancer)
+* Brainstorm over project's design / architecture
 * Create a list of questions to clarify the requirements
 
 ### Week 7
@@ -19,7 +19,7 @@
 * Experiment with SPARQL endpoints
 
 ### Week 8
-* Create the interface mockups
+* Create the UI mockups
 * Create the general architecture diagram
 * Create the conceptual model - RDF graph - diagram
 * Started working on Scholarly HTML
