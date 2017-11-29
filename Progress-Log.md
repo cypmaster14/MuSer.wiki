@@ -26,7 +26,7 @@
 
 ### Week 9
 * Finished Open API Documentation  - [MuSeR @ SwaggerHub](https://app.swaggerhub.com/apis/WADE-Muser/muser/1.0.0)
-* Create [Use-Case](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/use_case.png), Sequence [Get Artist](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/sequence_get_artist.png) / [Generate Playlist diagrams](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/sequence_generate_playlist.png)
+* Create [Use-Case](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/use_case.png), Sequence [Get Artist](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/sequence_get_artist.png) / [Generate Playlist](https://raw.githubusercontent.com/cypmaster14/MuSer/master/misc/diagrams/sequence_generate_playlist.png) diagrams
 * Create AWS Account
 * Experiment with the technologies that will be used in the implementation of the project (AWS Lambda, AWS API Gateway, Dynamo DB)
 * Install GraphDB server on EC2 Instance
